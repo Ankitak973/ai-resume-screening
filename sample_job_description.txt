@@ -1,0 +1,16 @@
+We are looking for an entry-level Data Analyst.
+
+Required skills:
+- Python and SQL
+- Pandas and NumPy
+- Data cleaning and exploratory data analysis
+- Statistics and data visualization
+- Power BI or Tableau
+- Machine learning fundamentals
+- Good communication and problem-solving skills
+
+Responsibilities:
+- Collect, clean, and analyse datasets.
+- Create reports and dashboards.
+- Identify trends and patterns.
+- Communicate findings to business stakeholders.
